@@ -1,10 +1,10 @@
 {
-  "generated": "2026-11-29T00:00:42.723263+00:00",
+  "generated": "2026-11-29T00:30:41.816993+00:00",
   "source": "Official EUMETSAT MTG-FIR external dataset",
   "format": "fgb",
   "recent_days": 4,
-  "latest_hotspot": "2026-11-28T23:40:00+00:00",
-  "feature_count": 8731,
+  "latest_hotspot": "2026-11-28T23:50:00+00:00",
+  "feature_count": 8735,
   "files": [
     {
       "path": "mtg_fir/MTG_FIR_ITA_20261126.fgb",
@@ -45,15 +45,15 @@
       "label": "MTG_FIR_ITA_20261128",
       "date": "2026-11-28",
       "start": "2026-11-28T05:40:00+00:00",
-      "end": "2026-11-28T23:40:00+00:00",
-      "count": 1057,
+      "end": "2026-11-28T23:50:00+00:00",
+      "count": 1061,
       "satellites": {
-        "MTG-FIR": 1057
+        "MTG-FIR": 1061
       },
       "fire_results": {
-        "1": 718,
-        "2": 277,
-        "3": 62
+        "1": 719,
+        "2": 279,
+        "3": 63
       }
     }
   ]
