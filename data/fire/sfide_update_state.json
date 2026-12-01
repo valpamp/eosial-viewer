@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-01T16:30:12.450558+00:00",
-  "latest_hotspot": "2026-12-01T15:30:00+00:00",
+  "generated": "2026-12-01T17:00:08.784627+00:00",
+  "latest_hotspot": "2026-12-01T16:08:00+00:00",
   "latest_by_satellite": {
     "MET-10": "2026-12-01T15:30:00+00:00",
     "MET-11": "2026-11-30T23:50:00+00:00",
-    "MTG-1": "2026-12-01T15:18:00+00:00"
+    "MTG-1": "2026-12-01T16:08:00+00:00"
   },
-  "feature_count": 1666886,
+  "feature_count": 1666889,
   "format": "fgb",
   "archive_period": "week",
   "archive_manifest": "sfide_archive_manifest.json"
