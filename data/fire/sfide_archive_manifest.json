@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T17:30:08.131874+00:00",
+  "generated": "2026-12-02T18:00:09.006342+00:00",
   "format": "fgb",
   "archive_period": "week",
   "months": [
@@ -798,7 +798,7 @@
       "label": "2026 week 49",
       "start": "2026-11-30T00:28:00+00:00",
       "end": "2026-12-02T16:38:00+00:00",
-      "count": 387,
+      "count": 392,
       "files": {
         "fgb": "archive/sfide_2026_W49.fgb"
       }
