@@ -343,7 +343,7 @@
             const [west, south, east, north] = record.bounds;
             map.fitBounds([[south, west], [north, east]], { animate: false });
         }
-        status.textContent = `Model ${record.model_version}`;
+        status.textContent = `Model ${record.model_version} · ${record.platform || 'Suomi NPP'} VIIRS`;
         const stats = record.stats;
         element('coverage').textContent = `Map coverage: ${stats.valid_pixels.toLocaleString()} valid pixels · median ${stats.median}% LFMC`;
         for (const [id, path] of [['download', record.raster], ['provenance', record.provenance]]) {
