@@ -1,13 +1,14 @@
 {
-  "generated": "2026-12-04T01:30:43.844621+00:00",
-  "latest_hotspot": "2026-12-03T21:20:00+00:00",
+  "generated": "2026-12-04T02:00:44.089200+00:00",
+  "latest_hotspot": "2026-12-04T01:30:00+00:00",
   "latest_by_satellite": {
-    "MTG-FIR": "2026-12-03T21:20:00+00:00"
+    "MTG-FIR": "2026-12-04T01:30:00+00:00"
   },
-  "feature_count": 1021,
+  "feature_count": 1022,
   "files": [
     "mtg_fir/MTG_FIR_ITA_20261201.fgb",
     "mtg_fir/MTG_FIR_ITA_20261202.fgb",
-    "mtg_fir/MTG_FIR_ITA_20261203.fgb"
+    "mtg_fir/MTG_FIR_ITA_20261203.fgb",
+    "mtg_fir/MTG_FIR_ITA_20261204.fgb"
   ]
 }
