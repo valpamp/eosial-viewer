@@ -17,7 +17,7 @@
     <script defer src="../js/map-toolbar.js?v=20261120.5"></script>
     <script defer src="../js/timeseries.js?v=20261120"></script>
     <script defer src="../js/lfmc-render.js?v=20261120.7"></script>
-    <script defer src="../js/fire-weather.js?v=20261120.10"></script>
+    <script defer src="../js/fire-weather.js?v=20261203.1"></script>
 </head>
 <body class="fire-weather">
     <aside class="weather-panel" aria-label="LFMC controls">
@@ -25,7 +25,7 @@
             <header>
                 <h1>EOSIAL Fire Weather Viewer</h1>
                 <a href="../">Active Fire Viewer</a>
-                <p>Western USA · Suomi NPP VIIRS</p>
+                <p>Western USA · NOAA-20 VIIRS</p>
             </header>
             <label for="composite">LFMC composite</label>
             <select id="composite" disabled></select>
@@ -49,6 +49,7 @@
             <p id="field-site-status" role="status"></p>
             <p id="weather-status" role="status">Loading available composites…</p>
             <p id="coverage"></p>
+            <p class="weather-license-notice">Before downloading or reusing maps, read the <a href="https://github.com/valpamp/lfmc-multisensor/blob/main/OUTPUT_TERMS.md">applicable output terms</a>. Public-sector customers do not automatically exempt commercial contractors. <a href="https://github.com/valpamp/lfmc-multisensor/blob/main/docs/guide/licensing.md">Licensing FAQ and contacts</a>. Proposed revisions remain a draft until approved; earlier permissions remain effective.</p>
             <a id="download" hidden>Download GeoTIFF</a>
             <a id="provenance" hidden>Map provenance</a>
             <section>
