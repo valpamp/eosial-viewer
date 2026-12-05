@@ -1,41 +1,11 @@
 {
-  "generated": "2026-12-04T23:30:28.946336+00:00",
+  "generated": "2026-12-05T00:00:28.851367+00:00",
   "source": "Sentinel-3 SLSTR NRT external dataset",
   "format": "fgb",
   "recent_days": 4,
   "latest_hotspot": "2026-12-04T20:26:34+00:00",
-  "feature_count": 99,
+  "feature_count": 96,
   "files": [
-    {
-      "path": "s3/S3_FRP_S3A_ITA_20261201195946.fgb",
-      "format": "fgb",
-      "label": "S3_FRP_S3A_ITA_20261201195946",
-      "date": "2026-12-01",
-      "start": "2026-12-01T20:02:45+00:00",
-      "end": "2026-12-01T20:02:45+00:00",
-      "count": 1,
-      "satellites": {
-        "S3A": 1
-      },
-      "products": {
-        "S3A_SL_2_FRP____20261201T195946_20261201T200246_20261201T204719_0179_147_014______MAR_O_NR_003.SEN3": 1
-      }
-    },
-    {
-      "path": "s3/S3_FRP_S3B_ITA_20261201210507.fgb",
-      "format": "fgb",
-      "label": "S3_FRP_S3B_ITA_20261201210507",
-      "date": "2026-12-01",
-      "start": "2026-12-01T21:06:05+00:00",
-      "end": "2026-12-01T21:06:05+00:00",
-      "count": 2,
-      "satellites": {
-        "S3B": 2
-      },
-      "products": {
-        "S3B_SL_2_FRP____20261201T210507_20261201T210807_20261201T231724_0179_127_257______MAR_O_NR_003.SEN3": 2
-      }
-    },
     {
       "path": "s3/S3_FRP_S3A_ITA_20261202095440.fgb",
       "format": "fgb",
