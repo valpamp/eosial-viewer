@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-05T22:07:32.475647+00:00",
-  "latest_hotspot": "2026-12-05T21:20:00+00:00",
+  "generated": "2026-12-05T22:37:00.388058+00:00",
+  "latest_hotspot": "2026-12-05T22:10:00+00:00",
   "latest_by_satellite": {
-    "MTG-FIR": "2026-12-05T21:20:00+00:00"
+    "MTG-FIR": "2026-12-05T22:10:00+00:00"
   },
-  "feature_count": 2296,
+  "feature_count": 2304,
   "files": [
     "mtg_fir/MTG_FIR_ITA_20261202.fgb",
     "mtg_fir/MTG_FIR_ITA_20261203.fgb",
