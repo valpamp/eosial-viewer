@@ -74,24 +74,37 @@
     const noData = 65535;
     const minimum = 30;
     const maximum = 250;
-    const scale = colors => colors.map((color, index) =>
-        [minimum + (maximum - minimum) * index / (colors.length - 1), color]);
-    // RdYlGn and RdYlBu use the standard 11 ColorBrewer stops.
+    // The neutral colour sits at 100% LFMC (equal water and dry mass), not at the
+    // middle of the 30-250% display range: drier colours span 30-100% and moister
+    // colours 100-250%, as in Rao et al. (2020, ~100%) and DEA FMC (75%).
+    const neutral = 100;
+    const split = (dry, moist) => [
+        ...dry.map((color, i) => [minimum + (neutral - minimum) * i / (dry.length - 1), color]),
+        ...moist.map((color, i) => [neutral + (maximum - neutral) * (i + 1) / moist.length, color])];
+    // Stepped classes: [upper bound, colour]; a class includes its upper bound.
+    const classes = bands => bands.flatMap(([upper, color], i) =>
+        [[i ? bands[i - 1][0] : minimum, color], [upper, color]]);
     const schemes = {
-        rdylgn: scale(['#a50026', '#d73027', '#f46d43', '#fdae61', '#fee08b', '#ffffbf',
-            '#d9ef8b', '#a6d96a', '#66bd63', '#1a9850', '#006837']),
-        rdylbu: scale(['#a50026', '#d73027', '#f46d43', '#fdae61', '#fee090', '#ffffbf',
-            '#e0f3f8', '#abd9e9', '#74add1', '#4575b4', '#313695']),
-        desert: [[30, '#642809'], [55, '#b86129'], [80, '#e7af57'],
-            [95, '#d4ca76'], [100, '#a1d99b'], [130, '#83c888'], [160, '#60ad71'],
-            [190, '#449359'], [220, '#24723e'], [250, '#00441b']]
+        // ColorBrewer RdYlGn and RdYlBu (11 stops), neutral yellow at 100%.
+        rdylgn: split(['#a50026', '#d73027', '#f46d43', '#fdae61', '#fee08b', '#ffffbf'],
+            ['#d9ef8b', '#a6d96a', '#66bd63', '#1a9850', '#006837']),
+        rdylbu: split(['#a50026', '#d73027', '#f46d43', '#fdae61', '#fee090', '#ffffbf'],
+            ['#e0f3f8', '#abd9e9', '#74add1', '#4575b4', '#313695']),
+        // Brown-yellow-green after the Rao et al. LFMC viewer (Earth Engine NDVI palette).
+        brylgn: split(['#703103', '#945629', '#ce7e45', '#df923d', '#f1b555', '#fcd163'],
+            ['#99b718', '#74a901', '#529400', '#3e8601', '#207401', '#056201', '#004c00', '#023b01']),
+        // Fire-relevant classes: <=60 critical, 60-80 very dry, 80-100 dry,
+        // 100-150 moderate, 150-200 moist, >200 very moist.
+        fire: classes([[60, '#a50026'], [80, '#e34a33'], [100, '#fdae61'], [150, '#ffffd4'],
+            [200, '#91bfdb'], [maximum, '#4575b4']])
     };
     try {
-        const saved = localStorage.getItem('eosial-lfmc-palette');
+        let saved = localStorage.getItem('eosial-lfmc-palette');
+        if (saved === 'desert') saved = 'brylgn';  // renamed palette
         if (Object.hasOwn(schemes, saved)) colorScheme.value = saved;
     } catch { /* Preferences may be unavailable in private browsing. */ }
     const ratio = (value) => (value - minimum) / (maximum - minimum);
-    const ticks = [[30, '≤30'], [60, '60'], [100, '100'], [150, '150'], [200, '200'], [250, '≥250']];
+    const ticks = [[30, '≤30'], [60, '60'], [80, '80'], [100, '100'], [150, '150'], [200, '200'], [250, '≥250']];
     function interpolate(stops) {
         const channels = stops.map(([, color]) => color.slice(1).match(/.{2}/g).map(hex => parseInt(hex, 16)));
         return Array.from({ length: maximum - minimum + 1 }, (_, i) => {
@@ -151,7 +164,7 @@
     let nextJob = 0;
     let worker;
     try {
-        const background = new Worker(new URL('lfmc-render.js?v=20261120.7', document.currentScript.src));
+        const background = new Worker(new URL('lfmc-render.js?v=20261205.4', document.currentScript.src));
         worker = background;
         background.onmessage = ({ data }) => {
             complete(data.id, data.buffer, data.error && new Error(data.error));
@@ -188,7 +201,7 @@
             if (task.cancelled) continue;
             active.set(task.id, task);
             if (worker) worker.postMessage({ id: task.id, tile: task.tile });
-            else localRender(task.tile, () => !task.cancelled).then(
+            else localRender(task.tile, () => !task.cancelled, task.abort.signal).then(
                 buffer => complete(task.id, buffer),
                 error => complete(task.id, null, error)
             );
@@ -196,12 +209,19 @@
     }
 
     function queueTile(tile) {
-        const task = { id: ++nextJob, tile };
+        const task = { id: ++nextJob, tile, abort: new AbortController() };
         task.promise = new Promise((resolve, reject) => Object.assign(task, { resolve, reject }));
         task.cancel = () => {
+            if (task.cancelled) return;
             task.cancelled = true;
             task.resolve(null);
-            if (worker && active.has(task.id)) worker.postMessage({ id: task.id, cancel: true });
+            task.abort.abort();
+            // Free the slot now: the renderer aborts the tile's reads and its reply is ignored,
+            // so tiles of the previous date or palette never delay the new ones.
+            if (active.delete(task.id)) {
+                if (worker) worker.postMessage({ id: task.id, cancel: true });
+                pump();
+            }
         };
         waiting.push(task);
         pump();

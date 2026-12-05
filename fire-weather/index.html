@@ -16,8 +16,8 @@
     <script defer src="../js/utils.js"></script>
     <script defer src="../js/map-toolbar.js?v=20261120.5"></script>
     <script defer src="../js/timeseries.js?v=20261120"></script>
-    <script defer src="../js/lfmc-render.js?v=20261120.7"></script>
-    <script defer src="../js/fire-weather.js?v=20261203.1"></script>
+    <script defer src="../js/lfmc-render.js?v=20261205.4"></script>
+    <script defer src="../js/fire-weather.js?v=20261205.4"></script>
 </head>
 <body class="fire-weather">
     <aside class="weather-panel" aria-label="LFMC controls">
@@ -33,9 +33,10 @@
             <input id="opacity" type="range" min="0" max="1" value="0.8" step="0.05">
             <label for="color-scheme">Color palette</label>
             <select id="color-scheme">
-                <option value="rdylgn">RdYlGn · Red–Yellow–Green</option>
+                <option value="rdylgn" selected>RdYlGn · Red–Yellow–Green</option>
                 <option value="rdylbu">RdYlBu · Red–Yellow–Blue</option>
-                <option value="desert" selected>Desert to Forest</option>
+                <option value="brylgn">BrYlGn · Brown–Yellow–Green</option>
+                <option value="fire">Fire classes · 60 / 80 / 100 / 150 / 200%</option>
             </select>
             <div class="weather-legend" aria-label="LFMC color scale, percentage of dry mass">
                 <strong>LFMC (% dry mass)</strong>
