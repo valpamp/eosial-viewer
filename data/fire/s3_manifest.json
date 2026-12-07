@@ -1,71 +1,11 @@
 {
-  "generated": "2026-12-06T23:30:28.884153+00:00",
+  "generated": "2026-12-07T00:00:30.589511+00:00",
   "source": "Sentinel-3 SLSTR NRT external dataset",
   "format": "fgb",
   "recent_days": 4,
   "latest_hotspot": "2026-12-06T21:14:59+00:00",
-  "feature_count": 93,
+  "feature_count": 72,
   "files": [
-    {
-      "path": "s3/S3_FRP_S3A_ITA_20261203092829.fgb",
-      "format": "fgb",
-      "label": "S3_FRP_S3A_ITA_20261203092829",
-      "date": "2026-12-03",
-      "start": "2026-12-03T09:31:25+00:00",
-      "end": "2026-12-03T09:31:25+00:00",
-      "count": 9,
-      "satellites": {
-        "S3A": 9
-      },
-      "products": {
-        "S3A_SL_2_FRP____20261203T092829_20261203T093129_20261203T112857_0179_147_036______MAR_O_NR_003.SEN3": 9
-      }
-    },
-    {
-      "path": "s3/S3_FRP_S3A_ITA_20261203204823.fgb",
-      "format": "fgb",
-      "label": "S3_FRP_S3A_ITA_20261203204823",
-      "date": "2026-12-03",
-      "start": "2026-12-03T20:49:54+00:00",
-      "end": "2026-12-03T20:50:28+00:00",
-      "count": 4,
-      "satellites": {
-        "S3A": 4
-      },
-      "products": {
-        "S3A_SL_2_FRP____20261203T204823_20261203T205123_20261203T213657_0179_147_043______MAR_O_NR_003.SEN3": 4
-      }
-    },
-    {
-      "path": "s3/S3_FRP_S3A_ITA_20261203205123.fgb",
-      "format": "fgb",
-      "label": "S3_FRP_S3A_ITA_20261203205123",
-      "date": "2026-12-03",
-      "start": "2026-12-03T20:51:35+00:00",
-      "end": "2026-12-03T20:52:18+00:00",
-      "count": 5,
-      "satellites": {
-        "S3A": 5
-      },
-      "products": {
-        "S3A_SL_2_FRP____20261203T205123_20261203T205423_20261203T213648_0179_147_043______MAR_O_NR_003.SEN3": 5
-      }
-    },
-    {
-      "path": "s3/S3_FRP_S3B_ITA_20261203200945.fgb",
-      "format": "fgb",
-      "label": "S3_FRP_S3B_ITA_20261203200945",
-      "date": "2026-12-03",
-      "start": "2026-12-03T20:12:23+00:00",
-      "end": "2026-12-03T20:12:52+00:00",
-      "count": 3,
-      "satellites": {
-        "S3B": 3
-      },
-      "products": {
-        "S3B_SL_2_FRP____20261203T200945_20261203T201245_20261203T205754_0179_127_285______MAR_O_NR_003.SEN3": 3
-      }
-    },
     {
       "path": "s3/S3_FRP_S3A_ITA_20261204202212.fgb",
       "format": "fgb",
