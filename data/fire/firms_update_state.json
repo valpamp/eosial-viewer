@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-12T05:00:06.007000+00:00",
-  "latest_hotspot": "2026-12-12T00:49:00+00:00",
+  "generated": "2026-12-12T05:30:07.926851+00:00",
+  "latest_hotspot": "2026-12-12T02:28:00+00:00",
   "latest_by_product": {
-    "noaa-20-viirs-c2": "2026-12-12T00:07:00+00:00",
-    "noaa-21-viirs-c2": "2026-12-12T00:49:00+00:00"
+    "noaa-20-viirs-c2": "2026-12-12T01:47:00+00:00",
+    "noaa-21-viirs-c2": "2026-12-12T02:28:00+00:00"
   },
-  "feature_count": 81,
+  "feature_count": 94,
   "files": [
     "firms/FIRMS_ITA_2026343.fgb",
     "firms/FIRMS_ITA_2026344.fgb",
