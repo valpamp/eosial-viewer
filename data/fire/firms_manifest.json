@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-12T04:00:06.937617+00:00",
+  "generated": "2026-12-12T04:30:06.080050+00:00",
   "source": "NASA FIRMS NRT external dataset",
   "format": "fgb",
   "recent_days": 4,
   "latest_hotspot": "2026-12-12T00:49:00+00:00",
-  "feature_count": 78,
+  "feature_count": 81,
   "files": [
     {
       "path": "firms/FIRMS_ITA_2026343.fgb",
@@ -62,14 +62,16 @@
       "format": "fgb",
       "label": "FIRMS_ITA_2026346",
       "date": "2026-12-12",
-      "start": "2026-12-12T00:47:00+00:00",
+      "start": "2026-12-12T00:05:00+00:00",
       "end": "2026-12-12T00:49:00+00:00",
-      "count": 13,
+      "count": 16,
       "products": {
-        "noaa-21-viirs-c2": 13
+        "noaa-21-viirs-c2": 13,
+        "noaa-20-viirs-c2": 3
       },
       "satellites": {
-        "N21": 13
+        "N21": 13,
+        "N20": 3
       }
     }
   ]
