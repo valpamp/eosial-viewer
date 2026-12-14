@@ -1,15 +1,12 @@
 {
-  "generated": "2026-12-13T23:30:38.775897+00:00",
+  "generated": "2026-12-14T00:00:39.653104+00:00",
   "latest_hotspot": "2026-12-13T21:34:08+00:00",
   "latest_by_satellite": {
     "S3A": "2026-12-13T21:34:08+00:00",
     "S3B": "2026-12-13T20:54:42+00:00"
   },
-  "feature_count": 56,
+  "feature_count": 43,
   "files": [
-    "s3/S3_FRP_S3A_ITA_20261210094711.fgb",
-    "s3/S3_FRP_S3A_ITA_20261210210706.fgb",
-    "s3/S3_FRP_S3B_ITA_20261210202827.fgb",
     "s3/S3_FRP_S3A_ITA_20261211204055.fgb",
     "s3/S3_FRP_S3A_ITA_20261211204355.fgb",
     "s3/S3_FRP_S3A_ITA_20261212201444.fgb",
