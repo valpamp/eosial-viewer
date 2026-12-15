@@ -1,14 +1,13 @@
 {
-  "generated": "2026-12-14T23:30:20.708626+00:00",
+  "generated": "2026-12-15T00:00:27.450821+00:00",
   "latest_hotspot": "2026-12-14T12:33:00+00:00",
   "latest_by_product": {
     "modis-c6.1": "2026-12-13T14:39:00+00:00",
     "noaa-20-viirs-c2": "2026-12-14T12:33:00+00:00",
     "noaa-21-viirs-c2": "2026-12-14T11:36:00+00:00"
   },
-  "feature_count": 97,
+  "feature_count": 85,
   "files": [
-    "firms/FIRMS_ITA_2026345.fgb",
     "firms/FIRMS_ITA_2026346.fgb",
     "firms/FIRMS_ITA_2026347.fgb",
     "firms/FIRMS_ITA_2026348.fgb"
