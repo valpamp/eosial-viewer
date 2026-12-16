@@ -1,56 +1,11 @@
 {
-  "generated": "2026-12-15T23:35:08.099775+00:00",
+  "generated": "2026-12-16T00:04:39.737791+00:00",
   "source": "Sentinel-3 SLSTR NRT external dataset",
   "format": "fgb",
   "recent_days": 4,
   "latest_hotspot": "2026-12-15T20:41:09+00:00",
-  "feature_count": 51,
+  "feature_count": 30,
   "files": [
-    {
-      "path": "s3/S3_FRP_S3A_ITA_20261212201444.fgb",
-      "format": "fgb",
-      "label": "S3_FRP_S3A_ITA_20261212201444",
-      "date": "2026-12-12",
-      "start": "2026-12-12T20:16:53+00:00",
-      "end": "2026-12-12T20:17:42+00:00",
-      "count": 8,
-      "satellites": {
-        "S3A": 8
-      },
-      "products": {
-        "S3A_SL_2_FRP____20261212T201444_20261212T201744_20261212T210246_0179_147_171______MAR_O_NR_003.SEN3": 8
-      }
-    },
-    {
-      "path": "s3/S3_FRP_S3B_ITA_20261212095710.fgb",
-      "format": "fgb",
-      "label": "S3_FRP_S3B_ITA_20261212095710",
-      "date": "2026-12-12",
-      "start": "2026-12-12T09:58:41+00:00",
-      "end": "2026-12-12T09:58:47+00:00",
-      "count": 11,
-      "satellites": {
-        "S3B": 11
-      },
-      "products": {
-        "S3B_SL_2_FRP____20261212T095710_20261212T100010_20261212T115654_0179_128_022______MAR_O_NR_003.SEN3": 11
-      }
-    },
-    {
-      "path": "s3/S3_FRP_S3B_ITA_20261212212004.fgb",
-      "format": "fgb",
-      "label": "S3_FRP_S3B_ITA_20261212212004",
-      "date": "2026-12-12",
-      "start": "2026-12-12T21:21:22+00:00",
-      "end": "2026-12-12T21:21:22+00:00",
-      "count": 2,
-      "satellites": {
-        "S3B": 2
-      },
-      "products": {
-        "S3B_SL_2_FRP____20261212T212004_20261212T212304_20261212T233213_0180_128_029______MAR_O_NR_003.SEN3": 2
-      }
-    },
     {
       "path": "s3/S3_FRP_S3A_ITA_20261213213233.fgb",
       "format": "fgb",
