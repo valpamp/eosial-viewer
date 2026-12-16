@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T03:01:12.826108+00:00",
+  "generated": "2026-12-16T03:31:22.339570+00:00",
   "latest_hotspot": "2026-12-15T12:57:00+00:00",
   "latest_by_product": {
     "modis-c6.1": "2026-12-13T14:39:00+00:00",
@@ -10,6 +10,7 @@
   "files": [
     "firms/FIRMS_ITA_2026347.fgb",
     "firms/FIRMS_ITA_2026348.fgb",
-    "firms/FIRMS_ITA_2026349.fgb"
+    "firms/FIRMS_ITA_2026349.fgb",
+    "firms/FIRMS_ITA_2026350.fgb"
   ]
 }

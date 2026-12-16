@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T03:01:12.826108+00:00",
+  "generated": "2026-12-16T03:31:22.339570+00:00",
   "source": "NASA FIRMS NRT external dataset",
   "format": "fgb",
   "recent_days": 4,
@@ -58,6 +58,17 @@
         "N21": 13,
         "N20": 11
       }
+    },
+    {
+      "path": "firms/FIRMS_ITA_2026350.fgb",
+      "format": "fgb",
+      "label": "FIRMS_ITA_2026350",
+      "date": "2026-12-16",
+      "start": null,
+      "end": null,
+      "count": 0,
+      "products": {},
+      "satellites": {}
     }
   ]
 }
