@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-17T14:30:14.918040+00:00",
-  "latest_hotspot": "2026-12-17T01:53:00+00:00",
+  "generated": "2026-12-17T15:00:16.128380+00:00",
+  "latest_hotspot": "2026-12-17T11:36:00+00:00",
   "latest_by_product": {
-    "noaa-20-viirs-c2": "2026-12-17T01:53:00+00:00",
+    "noaa-20-viirs-c2": "2026-12-17T11:36:00+00:00",
     "noaa-21-viirs-c2": "2026-12-17T00:58:00+00:00"
   },
-  "feature_count": 119,
+  "feature_count": 120,
   "files": [
     "firms/FIRMS_ITA_2026348.fgb",
     "firms/FIRMS_ITA_2026349.fgb",
